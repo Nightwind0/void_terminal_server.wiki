@@ -1,0 +1,15 @@
+After building the server, install PostgreSQL 9 or newer.
+Then, follow these steps:
+
+1. Add a database "void"
+	1a) Become the user "postgres"
+	1b) createdb void
+2. Create user "void" (as postgres)
+	2a) createuser void
+	2b) psql void
+	2c) alter user void with password _your password here_
+	2d) grant all on database void to void;
+3. Run the create_database.sql using (psql void) as postgres user
+   psql void
+   \i create_database.sql
+4. Add a line "local void void             password" before all other lines in your pg_hba.conf
