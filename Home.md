@@ -1,4 +1,5 @@
 # Void Overview
+Void is copyright Star Wizard, LLC 2017
 Void is a massively multi-player online space sandbox game. Within the void you can find traders building an empire, space pirates pulling heists, world-builders bringing colonists to new worlds, and explorers finding new worlds and never-before-seen wonders. Play however you want, the game allows for all play-styles.
 
 The world of void consists of thousands of sectors, with connections between them forming a huge mesh. Each sector has many things to explore such as planets, outposts, and more. 
