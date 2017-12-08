@@ -6,6 +6,8 @@ The world of void consists of thousands of sectors, with connections between the
 ## Technical Details
 The void server is written in **C++11/14** and uses **PostgreSQL 9** to store the game data.
 Each connection spawns a thread with it's own socket, and series of unix local datagram sockets to facilitate communication between threads. 
+
+
 The universe is created using a **Python** script which randomly generates all the outposts, stardocks, planets, and the geography of the universe itself.
 
 ## Background
