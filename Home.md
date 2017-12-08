@@ -8,7 +8,9 @@ The void server is written in **C++11/14**, it is intended to run on a Unix-like
 Each connection spawns a thread with it's own socket, and series of unix local datagram sockets to facilitate communication between threads. 
 
 
-The universe is created using a **Python** script which randomly generates all the outposts, stardocks, planets, and the geography of the universe itself.
+The universe is created using a **Python** script which randomly generates all the outposts, stardocks, planets, and the geography of the universe itself. I wrote another Python script which draws the universe to a PNG file, here is an example:
+
+![](http://rechargeableonion.com/images/universe.png)
 
 I am using **cmake** to build void, and **GoogleTest** to run unit tests. The CMakeLists.txt file actually pulls down GoogleTest and builds it if you don't already have it.
 
